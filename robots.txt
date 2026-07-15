@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# The page is the product brochure — everything on it is meant to be read,
+# quoted and cited, by search engines and AI assistants alike.
+Sitemap: https://gymboo.toolszila.com/sitemap.xml

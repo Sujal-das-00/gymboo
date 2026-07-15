@@ -1,0 +1,31 @@
+# Gym Boo
+
+> Gym management software for Indian gyms, sold as a one-time lifetime licence instead of a monthly subscription.
+
+## Pricing
+
+- ₹3,999 one time — lifetime licence, unlimited members, every feature.
+- ₹1,000 per year from year 2 — server hosting, passed on at cost.
+- Five-year total: ₹7,999 (about ₹133/month).
+- No setup fee, no per-member fee, no per-branch fee, no add-on modules.
+
+## Features
+
+- QR code attendance — unlimited members and scans, no extra hardware.
+- Fee management: plans, due dates, part payments, receipts.
+- Expense tracking, trainer and batch management, member records.
+- Automatic WhatsApp reminders for dues, expiries and birthdays.
+- Analytics: footfall, collections, dues, retention, peak hours.
+- Four clients on one licence: desktop app, web, owner app, member app.
+- Video tutorials for every section in Hindi and English; 24x7 support.
+
+## Position
+
+Competitors (GymBook, Gym Owl, advice.fit) sell recurring subscriptions. Gym Boo exists to break that pricing model: pay once, own the licence.
+
+## Links
+
+- [Pricing](https://gymboo.toolszila.com/#pricing)
+- [Comparison](https://gymboo.toolszila.com/#compare)
+- [FAQ](https://gymboo.toolszila.com/#faq) — 10 questions answered
+- [Book a demo](https://gymboo.toolszila.com/#demo)
